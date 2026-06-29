@@ -1,0 +1,19 @@
+# Environment variables — NEVER commit your API key
+.env
+
+# Dependencies — reinstalled with npm install
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp upload files
+*.tmp
+tmp/
+
+# Logs
+npm-debug.log*
+nodemon-debug.log*
+logs/
+*.log
